@@ -1,0 +1,23 @@
+MONGODB_URI=mongodb+srv://heotaixanh121212_db_user:GVZL2dyz7wqZN1Os@cluster0.irzgiah.mongodb.net/timeskill?retryWrites=true&w=majority&appName=Cluster0
+
+JWT_SECRET=timeskill-production-secret-2024-heotaixanh-xyz789
+
+JWT_EXPIRE=7d
+PORT=10000
+NODE_ENV=production
+
+CORS_ORIGIN=https://timeskill.netlify.app,capacitor://localhost,http://localhost
+
+RATE_LIMIT_ENABLED=true
+
+# Bỏ comment khi có Firebase:
+# FIREBASE_PROJECT_ID=your-firebase-project-id
+# FIREBASE_CLIENT_EMAIL=firebase-adminsdk-xxxx@your-project.iam.gserviceaccount.com
+# FIREBASE_PRIVATE_KEY="-----BEGIN PRIVATE KEY-----\nMIIE...\n-----END PRIVATE KEY-----\n"
+
+# Bỏ comment khi muốn gửi email:
+# GMAIL_USER=your-email@gmail.com
+# GMAIL_APP_PASSWORD=xxxx-xxxx-xxxx-xxxx
+
+# Bỏ comment khi muốn dùng Claude AI:
+# ANTHROPIC_API_KEY=sk-ant-...

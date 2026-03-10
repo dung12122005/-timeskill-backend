@@ -1,0 +1,28 @@
+# render.yaml - Deploy TimeSkill Backend lên Render.com
+# Đặt file này vào thư mục gốc của backend/
+# Render sẽ tự động đọc và cấu hình
+
+services:
+  - type: web
+    name: timeskill-api
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+      # Các biến dưới đây phải điền tay trên Dashboard Render:
+      - key: MONGODB_URI
+        sync: false
+      - key: JWT_SECRET
+        sync: false
+      - key: JWT_EXPIRE
+        value: 7d
+      - key: CORS_ORIGIN
+        sync: false
+      - key: RATE_LIMIT_ENABLED
+        value: "true"
